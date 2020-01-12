@@ -8,3 +8,6 @@ public MyFruits() -dipultive constructor.
 public MyFruit(double value,int type,OOP_Point3D pos)
 
 # target
+this class is used at the GUI class "MyGameGUI". there, we save the fruits into a list for every scenario of the game.
+
+![](https://cdn.clipart.email/123ae0dfd68bc6fda70121b53aa58d5b_vector-fruits-apple-and-banana-isolated-on-white-stock-vector-_800-616.jpeg)
