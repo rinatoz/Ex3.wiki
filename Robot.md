@@ -6,7 +6,7 @@ double coins- amounts of coins , initialized with 0.
 OOP_Point3D pos -location point by x,y,z.
 
 # Constructors
-publis Robot() -dipultive constructor.
+public Robot() -dipultive constructor.
 public Robot(int id,int src,int dest,OOP_Point3D pos) 
 
 # Target
