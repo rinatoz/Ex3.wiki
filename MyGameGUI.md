@@ -21,3 +21,15 @@ public void addFruits()-this function accesses to the list of the fruitss on the
 public void drawRobots ()- this function place each robot at the GUI screen , by using the point3D of the robot. 
 
 public void drawFruits ()- this function place each fruit at the GUI screen , by using the point3D of the fruit. 
+
+private static int nextNode(oop_graph g,int src) - following to the next node at the graph.
+
+private long TimeToEnd ()
+
+private long start()
+
+private long stop()
+
+private boolean is running() 
+
+private String gameResults() - return String with the list of the robots which plays the game , with their score( num of coins).
