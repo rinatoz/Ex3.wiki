@@ -1,6 +1,6 @@
 # Objects
 game_service game
-OOP_DGrapg g
+OOP_DGraph g
 ArrayList<Robot> robots
 ArrayList<myFruits> fruits
 int mc
