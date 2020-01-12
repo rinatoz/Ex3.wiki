@@ -34,3 +34,5 @@ private boolean is running()
 
 private String gameResults() - return String with the list of the robots which plays the game , with their score( num of coins).
 
+![](file:///C:/Users/user/Desktop/ggg.PNG)
+
