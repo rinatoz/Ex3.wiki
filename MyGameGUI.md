@@ -1,6 +1,6 @@
 # Objects
-* game_service game
-* DGraph g
+* game_service game 
+* DGraph g 
 * Graph_Algo ga
 * ArrayList<Robot> robots
 * ArrayList<myFruits> fruits
@@ -13,32 +13,30 @@
 * MyManageGame m1
 
 # Constructors
-public MyGameGUI() - dipultive construtctor
-public MyGameGUI(game_serice game , OOP_DGraph g)
+* public MyGameGUI() - dipultive construtctor
+* public MyGameGUI(game_serice game , DGraph g)
 
 # functions
-private void limit() - helper function to building a GUI , check the limit of the final points (the minimum and maximum points)
+* public void limit() - helper function to building a GUI , check the limit of the final points (the minimum and maximum points)
 
-private void drawS() - this function draws the scenario of the game.
+* public void initGUI()- draw all (robots , fruits, and graph)
 
-private void addRobots -this function accesses to the list of the robots on the game's server, adding to a list of robots in this class. (using Json reader)
+* public void drawS() - this function draws the scenario of the game.
 
-private void addFruits()-this function accesses to the list of the fruitss on the game's server, adding to a list of fruits in this class. (using Json reader)
+* public void addRobots -this function accesses to the list of the robots on the game's server, adding to a list of robots in this class. (using Json reader)
 
-private void drawRobots ()- this function place each robot at the GUI screen , by using the point3D of the robot. 
+* public void addFruits()-this function accesses to the list of the fruitss on the game's server, adding to a list of fruits in this class. (using Json reader)
 
-private void drawFruits ()- this function place each fruit at the GUI screen , by using the point3D of the fruit. 
+* public void drawRobots ()- this function place each robot at the GUI screen , by using the point3D of the robot. 
 
-private static int nextNode(oop_graph g,int src) - following to the next node at the graph.
+* public void drawFruits ()- this function place each fruit at the GUI screen , by using the point3D of the fruit. 
 
-private long TimeToEnd ()
+* public void Mouse() - let the costumer choose start nodes to the robots.
 
-private long start()
+* public void moveRobotsManual() - let the costumer move the robots by mouse,the game offers the neighboring vertices to the vertex the robot is on.
 
-private long stop()
+* public void run() -( implements Runable) , at the constructor the costumer choose type of game , this is the function that run the game. using threads.
 
-private boolean is running() 
 
-private String gameResults() - return String with the list of the robots which plays the game , with their score( num of coins).
 
 ![](https://scontent.fsdv3-1.fna.fbcdn.net/v/t1.0-9/82643907_2741991509201871_1537314721047248896_n.jpg?_nc_cat=104&_nc_ohc=XxtWDaN5EH0AX9-zfvH&_nc_ht=scontent.fsdv3-1.fna&oh=3bdd22d3b3e961a2d26f60072479c061&oe=5EA0E831)
