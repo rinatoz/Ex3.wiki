@@ -34,4 +34,4 @@ private boolean is running()
 
 private String gameResults() - return String with the list of the robots which plays the game , with their score( num of coins).
 
-![](https://scontent.fsdv3-1.fna.fbcdn.net/v/t1.0-9/82291892_2735370819863940_3905127107545530368_n.jpg?_nc_cat=110&_nc_ohc=asXZaUGLLDkAQmB-O15-80_XZln5pn9W7NJKkHOrDKOFsR3ZdlaPc-Beg&_nc_ht=scontent.fsdv3-1.fna&oh=bc707df5d447f54d14cfb216d7b33acd&oe=5E9E6160)
+![](https://scontent.fsdv3-1.fna.fbcdn.net/v/t1.0-9/82643907_2741991509201871_1537314721047248896_n.jpg?_nc_cat=104&_nc_ohc=XxtWDaN5EH0AX9-zfvH&_nc_ht=scontent.fsdv3-1.fna&oh=3bdd22d3b3e961a2d26f60072479c061&oe=5EA0E831)
