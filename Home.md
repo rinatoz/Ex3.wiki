@@ -10,6 +10,13 @@ then, this message appears:
 
 the costumer choose which type of game he want to play: automatic or by mosue.
 
+if the costumer choose "automatic" type of game- the game starts.  (using the functions at the MyMangaeGame class).
+
+else, this message would be appears:
+
+![](https://scontent.fsdv3-1.fna.fbcdn.net/v/t1.0-9/82128309_2742047185862970_4425296596833402880_n.jpg?_nc_cat=102&_nc_ohc=UDf5h4QGLrEAX91Kc6J&_nc_ht=scontent.fsdv3-1.fna&oh=0cbcd4cc48d0b9e8c8f5b5c74774b36f&oe=5ED4A27E) 
+
+and than, he starts to play by mouse.
 
 
 ![](https://scontent.fsdv3-1.fna.fbcdn.net/v/t1.0-9/82643907_2741991509201871_1537314721047248896_n.jpg?_nc_cat=104&_nc_ohc=XxtWDaN5EH0AX9-zfvH&_nc_ht=scontent.fsdv3-1.fna&oh=3bdd22d3b3e961a2d26f60072479c061&oe=5EA0E831)Welcome 
