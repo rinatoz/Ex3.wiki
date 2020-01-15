@@ -2,12 +2,11 @@
 int src - the source node of the robot.
 int dest - the dest node of the robot.
 int id- the id of the robot.
-double coins- amounts of coins , initialized with 0.
-OOP_Point3D pos -location point by x,y,z.
+Point3D pos -location point by x,y,z.
 
 # Constructors
 public Robot() -dipultive constructor.
-public Robot(int id,int src,int dest,OOP_Point3D pos) 
+public Robot(int id,int src,int dest,Point3D pos) 
 
 # Target
 this class used at the GUI class "MyGameGUI".
