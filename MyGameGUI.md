@@ -1,9 +1,16 @@
 # Objects
-game_service game
-OOP_DGraph g
-ArrayList<Robot> robots
-ArrayList<myFruits> fruits
-int mc
+* game_service game
+* DGraph g
+* Graph_Algo ga
+* ArrayList<Robot> robots
+* ArrayList<myFruits> fruits
+* double maxX
+* double maxY
+* double minX
+* double minY
+* int scenario
+* String type
+* MyManageGame m1
 
 # Constructors
 public MyGameGUI() - dipultive construtctor
