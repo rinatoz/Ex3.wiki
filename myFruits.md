@@ -1,6 +1,6 @@
 # Objects
 double value -
-OOP_Pointt3D pos - fruit's location point by x,y,z.
+Pointt3D pos - fruit's location point by x,y,z.
 boolean whichfruit - true means banana , false means apple.
 
 # Constructors
