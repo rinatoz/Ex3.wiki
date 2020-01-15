@@ -1,5 +1,5 @@
 written on Eclipse.
 
-another classes
-watch this wiki
+to additional explanations
+[here](https://github.com/rinatoz/Ex2.git)
 .
