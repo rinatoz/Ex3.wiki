@@ -5,7 +5,7 @@ boolean whichfruit - true means banana , false means apple.
 
 # Constructors
 public MyFruits() -dipultive constructor.
-public MyFruit(double value,int type,OOP_Point3D pos)
+public MyFruit(double value,int type,Point3D pos)
 
 # target
 this class is used at the GUI class "MyGameGUI". there, we save the fruits into a list for every scenario of the game.
