@@ -1,5 +1,4 @@
-# KML Logger class:
-The following methods are implemented:
+The following methods are implemented in KML Logger class:
 1.KML_logger() - single constractor which constructs the header or beggining of the kml file structure - see code for more info. 
 2.Styleid(FileWriter fw,String styleid) - this function sets the icons of the kml (in our case it is apple,banana and robot icons). 
 3.fillFruit(FileWriter fw,String position,String fruit) - here we add the fruits to the file one by one while game is running. 
